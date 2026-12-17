@@ -126,7 +126,7 @@ If the crew device is offline, trips are recorded locally and synced in a batch 
 | [yugo-passenger-app](https://github.com/yugo-org/yugo-passenger-app) | Passenger app (React Native, Expo) |
 | [yugo-ops-mobile](https://github.com/yugo-org/yugo-ops-mobile) | Driver and conductor app (React Native, Expo) |
 | [yugo-dashboard-web](https://github.com/mesubash/yugo-dashboard-web) | Admin dashboard (Angular) |
-| [yugo-website](https://github.com/mesubash/yugo-website) | Public website |
+| [yugo-website](https://github.com/yugo-org/yugo-website) | Public website |
 | [yugo-tracker-firmware](https://github.com/yugo-org/yugo-tracker-firmware) | ESP32 GPS tracker firmware |
 | [yugo-simulator](https://github.com/yugo-org/yugo-simulator) | Simulated buses for testing without hardware |
 | [yugo-infra](https://github.com/yugo-org/yugo-infra) | Docker Compose setup for the whole backend |
